@@ -1,0 +1,29 @@
+{
+  "name": "@chartkit/renderer",
+  "version": "0.0.1",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@chartkit/db": "workspace:*",
+    "@aws-sdk/client-s3": "^3.583.0",
+    "bullmq": "^5.7.0",
+    "@napi-rs/canvas": "^0.1.53",
+    "chart.js": "^4.4.3",
+    "dotenv": "^16.4.5",
+    "drizzle-orm": "^0.30.10",
+    "@neondatabase/serverless": "^0.9.3",
+    "ioredis": "^5.3.2",
+    "sharp": "^0.33.4"
+  },
+  "devDependencies": {
+    "@chartkit/config": "workspace:*",
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "extends": "@chartkit/config/typescript",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {}
+  },
+  "include": ["src/**/*"]
+}
